@@ -1,0 +1,25 @@
+
+ DEADLOCK DETECTED at 2025-11-04T13:16:17.518263785
+ - Thread-1 is waiting for lock held by: Thread-2
+ - Thread-2 is waiting for lock held by: Thread-1
+
+
+ DEADLOCK DETECTED at 2025-11-04T13:16:19.520196477
+ - Thread-1 is waiting for lock held by: Thread-2
+ - Thread-2 is waiting for lock held by: Thread-1
+
+
+ DEADLOCK DETECTED at 2025-11-04T13:16:21.522047633
+ - Thread-1 is waiting for lock held by: Thread-2
+ - Thread-2 is waiting for lock held by: Thread-1
+
+
+ DEADLOCK DETECTED at 2025-11-04T13:16:23.523846429
+ - Thread-1 is waiting for lock held by: Thread-2
+ - Thread-2 is waiting for lock held by: Thread-1
+
+
+ DEADLOCK DETECTED at 2025-11-04T13:16:25.525874348
+ - Thread-1 is waiting for lock held by: Thread-2
+ - Thread-2 is waiting for lock held by: Thread-1
+
